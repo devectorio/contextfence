@@ -12,7 +12,7 @@ WORKDIR /app
 # manager explicitly so Dependabot can safely advance this image.
 RUN npm install --global pnpm@11.0.8 --ignore-scripts
 
-COPY package.json pnpm-lock.yaml ./
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN pnpm install --frozen-lockfile
 
 COPY index.html tsconfig*.json vite.config.ts ./
