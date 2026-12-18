@@ -34,6 +34,8 @@ pnpm test
 pnpm build
 ```
 
+For dependency updates, keep `pnpm-workspace.yaml` and `pnpm-lock.yaml` in sync. Run `pnpm notices` and review the changes to `THIRD_PARTY_NOTICES.txt`. Run `pnpm release:check` before merging and confirm the container build can install the frozen lockfile without registry credentials.
+
 ## Good contribution areas
 
 - Deterministic assertions over source IDs, chunks, citations, caches, and canaries.
